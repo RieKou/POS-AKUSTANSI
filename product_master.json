@@ -1,0 +1,10 @@
+{
+  "P001": {
+    "name": "LEM PIPA",
+    "cost": 5000,
+    "price_min": 8000,
+    "price_max": 10000,
+    "stock": 10,
+    "category": "LEM"
+  }
+}
